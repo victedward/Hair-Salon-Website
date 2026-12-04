@@ -1,0 +1,471 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fff9fc;
+    color: #30232d;
+    line-height: 1.6;
+}
+
+/* NAVIGATION */
+
+header {
+    background: #291526;
+    color: white;
+}
+
+.navbar {
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    font-size: 27px;
+}
+
+.logo span {
+    color: #f0a6c4;
+}
+
+.nav-links {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #f0a6c4;
+}
+
+/* BUTTONS */
+
+.btn {
+    display: inline-block;
+    background: #d86c9b;
+    color: white;
+    padding: 13px 24px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #b94d7b;
+    transform: translateY(-3px);
+}
+
+.secondary-btn {
+    background: transparent;
+    border: 2px solid white;
+    margin-left: 10px;
+}
+
+.secondary-btn:hover {
+    background: white;
+    color: #291526;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 570px;
+    display: flex;
+    align-items: center;
+    padding: 60px 10%;
+    color: white;
+
+    background:
+        linear-gradient(
+            rgba(41,21,38,0.75),
+            rgba(41,21,38,0.75)
+        ),
+        url("https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=1600")
+        center/cover;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.tagline {
+    color: #f0a6c4;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.hero h1 {
+    font-size: 52px;
+    line-height: 1.2;
+    margin: 20px 0;
+}
+
+.hero h1 span {
+    color: #f0a6c4;
+}
+
+.hero-content > p:not(.tagline) {
+    margin-bottom: 25px;
+}
+
+/* INTRODUCTION */
+
+.intro {
+    padding: 70px 10%;
+    text-align: center;
+    background: white;
+}
+
+.intro h2,
+.gallery h2,
+.services h2,
+.contact h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.intro p {
+    max-width: 750px;
+    margin: auto;
+    color: #666;
+}
+
+/* GALLERY */
+
+.gallery {
+    padding: 70px 8%;
+    text-align: center;
+}
+
+.section-text {
+    color: #777;
+    margin-bottom: 30px;
+}
+
+/* FILTER BUTTONS */
+
+.filter-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 35px;
+}
+
+.filter-btn {
+    padding: 11px 20px;
+    background: white;
+    color: #291526;
+    border: 1px solid #d86c9b;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+    background: #d86c9b;
+    color: white;
+}
+
+/* HAIRSTYLE CARDS */
+
+.hairstyle-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1150px;
+    margin: auto;
+}
+
+.hair-card {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.hair-card:hover {
+    transform: translateY(-7px);
+}
+
+.hair-card img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+}
+
+.hair-card h3 {
+    margin: 15px 10px 5px;
+    color: #8e3c68;
+}
+
+.hair-card p {
+    padding: 0 15px 20px;
+    color: #777;
+}
+
+.no-styles {
+    display: none;
+    margin-top: 25px;
+    color: #777;
+}
+
+/* SERVICES */
+
+.services {
+    background: white;
+    padding: 70px 8%;
+    text-align: center;
+}
+
+.service-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1100px;
+    margin: 35px auto 0;
+}
+
+.service-card {
+    padding: 30px 20px;
+    background: #fff5fa;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    transition: 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-7px);
+}
+
+.service-card h2 {
+    color: #d86c9b;
+    margin: 15px 0;
+}
+
+.service-card p {
+    margin-bottom: 20px;
+}
+
+/* ABOUT */
+
+.about {
+    padding: 70px 10%;
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+.about-image,
+.about-content {
+    flex: 1;
+}
+
+.about-image img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.about-content h2 {
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.about-content p {
+    margin-bottom: 25px;
+    color: #666;
+}
+
+/* CONTACT */
+
+.contact {
+    padding: 70px 20px;
+    text-align: center;
+    background: #fceaf2;
+}
+
+.contact-details {
+    margin: 25px 0;
+}
+
+.contact-details p {
+    margin: 10px 0;
+}
+
+/* BOOKING */
+
+.booking-section {
+    padding: 60px 20px;
+}
+
+.booking-container {
+    max-width: 600px;
+    margin: auto;
+    background: white;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.08);
+}
+
+.booking-container h1 {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.booking-container > p:not(.tagline) {
+    text-align: center;
+    color: #777;
+    margin-bottom: 25px;
+}
+
+form label {
+    display: block;
+    font-weight: bold;
+    margin: 15px 0 7px;
+}
+
+form input,
+form select,
+form textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-family: inherit;
+    font-size: 15px;
+    background: white;
+}
+
+form input:focus,
+form select:focus,
+form textarea:focus {
+    outline: 2px solid #d86c9b;
+    border-color: transparent;
+}
+
+.submit-btn {
+    width: 100%;
+    margin-top: 25px;
+    font-size: 16px;
+}
+
+#bookingMessage {
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+.back-link {
+    display: block;
+    margin-top: 20px;
+    text-align: center;
+    color: #b94d7b;
+    text-decoration: none;
+}
+
+/* FOOTER */
+
+footer {
+    background: #291526;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+footer p {
+    margin: 7px 0;
+}
+
+/* RESPONSIVENESS */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+    }
+
+    .nav-links {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .hero {
+        min-height: 450px;
+        padding: 45px 7%;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .hairstyle-container,
+    .service-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .about {
+        flex-direction: column;
+    }
+
+    .about-image,
+    .about-content {
+        width: 100%;
+    }
+
+    .about-image img {
+        height: 300px;
+    }
+}
+
+@media (max-width: 500px) {
+
+    .hairstyle-container,
+    .service-container {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .secondary-btn {
+        margin: 15px 0 0;
+    }
+
+    .booking-container {
+        padding: 25px 18px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+}

@@ -1,0 +1,116 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Appointment | Glamour Touch</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <h2 class="logo">Glamour<span>Touch.</span></h2>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="index.html#gallery">Hairstyles</a>
+            <a href="index.html#services">Services</a>
+            <a href="booking.html">Book Now</a>
+        </div>
+    </nav>
+</header>
+
+<section class="booking-section">
+
+    <div class="booking-container">
+
+        <p class="tagline">YOUR BEAUTY JOURNEY STARTS HERE</p>
+
+        <h1>Book Your Appointment</h1>
+
+        <p>Choose your preferred hairstyle and schedule your visit.</p>
+
+        <form id="bookingForm">
+
+            <label for="customerName">Full Name</label>
+            <input
+                type="text"
+                id="customerName"
+                placeholder="Enter your full name"
+                required
+            >
+
+            <label for="phone">Phone Number</label>
+            <input
+                type="tel"
+                id="phone"
+                placeholder="Enter your phone number"
+                required
+            >
+
+            <label for="service">Select Service</label>
+            <select id="service" required>
+                <option value="">Choose a service</option>
+                <option value="Braids">Braids - ₦15,000</option>
+                <option value="Cornrows">Cornrows - ₦8,000</option>
+                <option value="Natural Hair">Natural Hair - ₦10,000</option>
+                <option value="Wig Installation">Wig Installation - ₦12,000</option>
+                <option value="Locs Styling">Locs Styling - ₦15,000</option>
+            </select>
+
+            <label for="hairstyle">Preferred Hairstyle</label>
+            <input
+                type="text"
+                id="hairstyle"
+                placeholder="E.g. Knotless Braids"
+                required
+            >
+
+            <label for="date">Appointment Date</label>
+            <input type="date" id="date" required>
+
+            <label for="time">Appointment Time</label>
+            <select id="time" required>
+                <option value="">Select a time</option>
+                <option value="9:00 AM">9:00 AM</option>
+                <option value="10:00 AM">10:00 AM</option>
+                <option value="11:00 AM">11:00 AM</option>
+                <option value="12:00 PM">12:00 PM</option>
+                <option value="1:00 PM">1:00 PM</option>
+                <option value="2:00 PM">2:00 PM</option>
+                <option value="3:00 PM">3:00 PM</option>
+                <option value="4:00 PM">4:00 PM</option>
+                <option value="5:00 PM">5:00 PM</option>
+            </select>
+
+            <label for="message">Additional Information</label>
+            <textarea
+                id="message"
+                rows="4"
+                placeholder="Any special request? (Optional)"
+            ></textarea>
+
+            <button type="submit" class="btn submit-btn">
+                Confirm Booking
+            </button>
+
+        </form>
+
+        <p id="bookingMessage"></p>
+
+        <a href="index.html" class="back-link">Back to Homepage</a>
+
+    </div>
+
+</section>
+
+<footer>
+    <p>&copy; 2026 Glamour Touch Hair Studio.</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
